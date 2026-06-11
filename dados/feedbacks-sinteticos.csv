@@ -1,0 +1,19 @@
+id_feedback,data,canal,produto,comentario,nota
+F001,2026-05-02,Aplicativo,Aplicativo,"O aplicativo fecha quando tento abrir o extrato.",1
+F002,2026-05-03,Aplicativo,Pix,"Meu Pix ficou pendente e o valor saiu da conta.",1
+F003,2026-05-04,Aplicativo,Acesso,"O reconhecimento facial falhou várias vezes e bloqueou meu acesso.",2
+F004,2026-05-05,Aplicativo,Conta,"Gostei da nova tela inicial, ficou mais fácil encontrar o saldo.",5
+F005,2026-05-06,Chat,Cartão,"O chat demorou muito para encaminhar meu problema para uma pessoa.",2
+F006,2026-05-07,Aplicativo,Cartão,"O cartão virtual foi criado rapidamente e funcionou na compra.",5
+F007,2026-05-08,Agência,Pix,"A atendente explicou como cadastrar a chave Pix com clareza.",4
+F008,2026-05-09,Telefone,Cartão,"Contestei uma compra que não reconheço e ainda aguardo retorno.",2
+F009,2026-05-10,Aplicativo,Pix,"Não consegui transferir porque a chave apareceu como indisponível.",1
+F010,2026-05-11,Chat,Conta,"Recebi respostas automáticas repetidas e não consegui resolver o bloqueio.",2
+F011,2026-05-12,Aplicativo,Crédito,"A simulação mostrou parcelas e custo total de forma clara.",5
+F012,2026-05-13,Aplicativo,Aplicativo,"O extrato abriu, mas levou muito tempo para carregar.",3
+F013,2026-05-14,Telefone,Conta,"O bloqueio foi resolvido na primeira ligação.",4
+F014,2026-05-15,Aplicativo,Cartão,"A fatura apresentou a mesma compra duas vezes.",1
+F015,2026-05-16,Aplicativo,Pix,"Consegui fazer o Pix, porém foi difícil localizar o comprovante.",3
+F016,2026-05-17,Chat,Conta,"A atendente do chat foi cordial e resolveu minha dúvida.",5
+F017,2026-05-18,Aplicativo,Aplicativo,"As notificações de movimentação estão chegando com atraso.",2
+F018,2026-05-19,Aplicativo,Cartão,"Paguei parte da fatura, mas o limite ainda não foi atualizado.",2
